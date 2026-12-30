@@ -1,0 +1,31 @@
+{
+  "name": "Trapplewick",
+  "short_name": "Trapplewick",
+  "description": "A sliding-trap marble game. Slide the bars to drop your rivals’ marbles and keep your own. Play the computer or friends, or solve 40 puzzles. Free, no sign-up.",
+  "id": "/trapplewick/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d4449",
+  "theme_color": "#1d4449",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
